@@ -1,6 +1,6 @@
 {
-  "version": "26.8.0",
-  "release_date": "11/2/2026",
-  "release_notes": "-  Kreuzworträtsel: fixed Access sometimes hanging when a crossword was made with a phrase among the selected words.\n-  Reports open in Print Preview with a ribbon for printing, saving as PDF and closing. Geschichte and Sprüche reports have a Preview button that keeps the font sizes you set.\n-  Geschichte und Sprüche Wortschatz: the word list shows whether each word comes from the Geschicht or the Sprüche.\n-  Denken und Schreiben report revised for older students.",
+  "version": "26.8.1",
+  "release_date": "11/14/2026",
+  "release_notes": "-  Patch to fix some forms not showing correctly after the v26.8.0 release.",
   "download_url": "https://github.com/H4W9/DSD-Updates/raw/refs/heads/main/version.json"
 }
