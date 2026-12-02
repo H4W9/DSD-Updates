@@ -1,6 +1,6 @@
 {
-  "version": "26.8.1",
-  "release_date": "11/14/2026",
-  "release_notes": "-  Patch to fix some forms not showing correctly after the v26.8.0 release.",
+  "version": "26.9.0",
+  "release_date": "12/1/2026",
+  "release_notes": "-  Lieder Schatz: Kreuzworträtsel from a song. The verses chosen for printing are used; every row is a clue with one main word left blank, in random order, with the usual answer key and word list.\n\n-  German Luther Bible (1912): Print button for the selected chapter. The Bibel Kapitel report shows the book and chapter as heading and the verses with bold verse numbers.\n\n-  Fixed some forms and reports showing incorrectly or empty on some computers.\n\n-  Kreuzworträtsel: the word list now always shows all words; on some computers the last row was missing.",
   "download_url": "https://github.com/H4W9/DSD-Updates/raw/refs/heads/main/version.json"
 }
