@@ -1,0 +1,78 @@
+{
+  "id": "bibel-presentiert",
+  "version": "1",
+  "parts": [
+    {
+      "name": "1-Urgeschichte.zip",
+      "bytes": 214567442,
+      "unpacked": 214566680,
+      "sha256": "A9A868678CA2AA5D32608F81E69D1F9E818A966F4F97841B8F2392F7F645EEB6"
+    },
+    {
+      "name": "10-Kirche Anfang.zip",
+      "bytes": 932355200,
+      "unpacked": 932353642,
+      "sha256": "DCB0906BF7B323D1C7A48090F6917595620BE5DA8DAC01DA5C5530C97338B0FE"
+    },
+    {
+      "name": "11-Andere Themen.zip",
+      "bytes": 237593287,
+      "unpacked": 237591773,
+      "sha256": "49FA61D2D01273BA44E97819F66D7CE7E301CE4BD4AEE3ACC07FB581236CAE17"
+    },
+    {
+      "name": "2-Patriarchen.zip",
+      "bytes": 658566241,
+      "unpacked": 658564427,
+      "sha256": "CDF8B523D18C8A82B3113EC85A00E0640555EF7438685930919EB69FD18538C5"
+    },
+    {
+      "name": "3-Israel in die Wuste.zip",
+      "bytes": 419747554,
+      "unpacked": 419745080,
+      "sha256": "E5F230EA3510611D973A668B91281FFCCFBDB67888575B4F7336135C1E5375C1"
+    },
+    {
+      "name": "4-Kanaan und die Richter.zip",
+      "bytes": 378821234,
+      "unpacked": 378819684,
+      "sha256": "A816B834A2A498BFCF7CB0356BB998C85C3FDDFF3B44ABF14202D7E284D78124"
+    },
+    {
+      "name": "5-Vereinigte Reich.zip",
+      "bytes": 1092405296,
+      "unpacked": 1092402586,
+      "sha256": "2C720DE9D22BD5E5512F00A9C357EA138AA743F3AB451701E61C1EBBFE5E3640"
+    },
+    {
+      "name": "6-Verteilte Reich.zip",
+      "bytes": 982643102,
+      "unpacked": 982641322,
+      "sha256": "22DF8D295E8A7F85966C1691966CA1E112111D221CE174D4417AF5C8E5AF2178"
+    },
+    {
+      "name": "7-Gefangenschaft und Neuanfang.zip",
+      "bytes": 121131659,
+      "unpacked": 121130881,
+      "sha256": "A028C997E21E44D8B318145F460056AEBDE72A68BF8F1CE7C8D4345027DBF9CD"
+    },
+    {
+      "name": "8-Zwischen den Testamenten.zip",
+      "bytes": 616155103,
+      "unpacked": 616153083,
+      "sha256": "BD5CFA9B9A458756767CF0DE450C03FC5373864734621A36D32D735E1E20F81D"
+    },
+    {
+      "name": "9-Jesus Christus Part I.zip",
+      "bytes": 919170958,
+      "unpacked": 919169062,
+      "sha256": "C4F55A53595C8DB9ABA24203E653B102E27A3DB9EB7904F62443DA8E6ECD12B8"
+    },
+    {
+      "name": "9-Jesus Christus Part II.zip",
+      "bytes": 1670303838,
+      "unpacked": 1670301606,
+      "sha256": "CEB7A6911A2716696FB73160500B1F27A6927C0B2E8F4577895E5065CE90B90C"
+    }
+  ]
+}
