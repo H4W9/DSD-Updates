@@ -1,17 +1,41 @@
 {
-  "version": "1.0.0",
-  "release_date": "2026-12-13",
+  "version": "1.0.1",
+  "release_date": "2026-12-14",
   "min_version": "1.0.0",
   "important": false,
-  "title_de": "Die neue Deutsche Schule Datenbank",
-  "title_en": "The new Deutsche Schule Datenbank",
+  "title_de": "Verbesserungen und Korrekturen",
+  "title_en": "Improvements and fixes",
   "notes": {
     "de": [
-      "Erste Version der neuen Plattform für Windows, Apple Mac (Apple Silicon und Intel) und Raspberry Pi 5.",
+      "Lieder Schatz: eigene Notizen zu jedem Lied (Meine Notizen, über dem Kommentar): hinzufügen, bearbeiten und löschen. Notizen aus der Access-Version bleiben erhalten.",
+      "Der Schnellzugriff auf der Startseite lässt sich beliebig anordnen (Anpassen …).",
+      "Einstellungen → Menü: Bereiche und Einträge lassen sich am Griff ziehen, eine Kopie der Zeile folgt dem Zeiger. Bereiche lassen sich zuklappen (▸ / ▾, Alle zuklappen / Alle aufklappen).",
+      "Geburtstag! steht im Menü unter Kalender.",
+      "Lieder Schatz und Gebete öffnen mit der Liste und dem ersten Eintrag ausgewählt, solange noch nichts angesehen wurde.",
+      "Geschichten für Anfänger: jede Geschichte hat jetzt drei Sprüche (die im Buch gedruckten bleiben, die anderen aus der Lutherbibel), und Geschicht Sprüche Wortschatz hat die Bücher „Anfänger – Altes / Neues Testament“: zehn Wörter je Geschichte (sieben aus der Geschichte, eines aus jedem Spruch), Wiederholungslektionen bei jeder Wiederholung und einen Abschlußtest.",
+      "Schuljahre: ein neues Schuljahr füllt Daten, Name, Quartale und Lehrer selbst aus (das Jahr nach dem letzten), wie im alten DSD. Alles lässt sich weiter ändern.",
+      "Bücher der Bibel: ein neues Blatt auf einer Seite mit den Teilen der Bibel in Farbe, deutschen und englischen Namen, Abkürzungen und den Kapiteln jedes Buches.",
+      "Lizenz: ein aus dem Zertifikat-PDF kopierter Schlüssel wird angenommen, auch über mehrere Zeilen oder mit seiner Beschriftung. Die Lizenzseite hat eine Schaltfläche Einfügen.",
+      "Übernahme der alten Daten: auch .accde- und .accdr-Dateien lassen sich wählen (die Schuldaten werden aus DSDUserData_be.accdb daneben gelesen).",
+      "Einstellungen: die Gruppenüberschriften in der Seitenliste heben sich von den Seiten ab.",
+      "Dunkle Designs: die Hervorhebung unter dem Mauszeiger ist besser zu sehen.",
+      "Updates: unter Windows und auf dem Raspberry Pi lädt das Programm eine neue Version selbst herunter, prüft sie und installiert sie (DSD schließt sich und startet wieder; Ihre Daten bleiben erhalten). Auf dem Mac kommt die Datei in den Download-Ordner.",
       "Für den Mac: die passende ZIP-Datei laden (Apple Silicon = M1, M2, M3 … / Intel), entpacken, „DSD einrichten.command“ mit der rechten Maustaste anklicken → Öffnen (nur beim ersten Mal). Danach DSD.app in den Programme-Ordner ziehen."
     ],
     "en": [
-      "First version of the new platform for Windows, Apple Mac (Apple Silicon and Intel) and Raspberry Pi 5.",
+      "Song Books: your own notes on each song (My notes, above the commentary): add, edit and delete them. Notes from the Access version are kept.",
+      "Quick access on the start page can be put in any order (Customize …).",
+      "Settings → Menu: sections and items can be dragged by their grip, with a copy of the row following the pointer. Sections can be collapsed (▸ / ▾, Collapse all / Expand all).",
+      "Birthday! is listed under Calendar in the menu.",
+      "Song Books and Prayers open with the list showing and the first entry selected when nothing was looked at yet.",
+      "Geschichten für Anfänger: every story now has three Sprüche (the ones printed in the book are kept, the others from the Luther Bible), and Geschicht Sprüche Wortschatz has the books \"Anfänger – Altes / Neues Testament\": ten words per story (seven from the story, one from each Spruch), review lessons at each Wiederholung and an Abschlußtest.",
+      "School years: a new school year fills in its dates, name, quarters and teacher by itself (the year after the last one), like the old DSD. Everything can still be changed.",
+      "Books of the Bible: a new one-page sheet with the parts of the Bible in colour, German and English names, abbreviations and the chapters of each book.",
+      "License: a key copied from the certificate PDF is accepted, even over several lines or with its label. The license page has a Paste button.",
+      "Taking over the old data: .accde and .accdr files can be picked too (the school data is read from DSDUserData_be.accdb next to them).",
+      "Settings: the group headings in the page list stand out from the pages.",
+      "Dark themes: hover highlights are easier to see.",
+      "Updates: on Windows and the Raspberry Pi the program downloads a new version itself, checks it and installs it (DSD closes and starts again; your data is kept). On a Mac it downloads the file into Downloads.",
       "On a Mac: download the matching zip (Apple Silicon = M1, M2, M3 … / Intel), unpack it, right-click \"DSD einrichten.command\" → Open (first time only). Then drag DSD.app into the Applications folder."
     ]
   },
@@ -45,24 +69,30 @@
   ],
   "files": {
     "win-x64": {
-      "file": "DSD-Modern-Setup-1.0.0-win-x64.exe",
-      "bytes": 211752741,
-      "sha256": "AA31A6C46EB25848D290FAB0CD19203BF226EB6846B6AEABF52C770A881482C8"
+      "file": "DSD-Modern-Setup-win-x64.exe",
+      "bytes": 211764488,
+      "sha256": "37737CCAED84A9408EC24968AFB7294B51C0ABED08FA4EB68EDC6236CB15C73A"
     },
     "linux-arm64": {
-      "file": "DSD-Modern-1.0.0-linux-arm64.run",
-      "bytes": 239162024,
-      "sha256": "153531843F8557CEF8C53BC215D895544C380CD1A9D7255CCA512F8373859BEC"
+      "file": "DSD-Modern-linux-arm64.run",
+      "bytes": 239305803,
+      "sha256": "F895A56261AAD6C088D2ED8FF9B5D21A40E0779B09C45B5459312A5E8F244553"
     },
     "osx-arm64": {
-      "file": "DSD-Modern-1.0.0-osx-arm64.zip",
-      "bytes": 248454363,
-      "sha256": "66F9C2C7C164954E3C0930D63B8CFE5700EE146BAE1D60F4AECC44F451302DA3"
+      "file": "DSD-Modern-osx-arm64.zip",
+      "bytes": 248600600,
+      "sha256": "367ECF8810A9DCE1CAFC50CB00284261CEBC695AB859F7F015D8559CF4C64EE2"
     },
     "osx-x64": {
-      "file": "DSD-Modern-1.0.0-osx-x64.zip",
-      "bytes": 251107444,
-      "sha256": "85BE104B521BA467C631C5DF9FE3FFD33052F526A0E5860E4077DA58F7F283FE"
+      "file": "DSD-Modern-osx-x64.zip",
+      "bytes": 251253683,
+      "sha256": "2DCDCD3ADE16791BA9EA9357BFD4A74B36969EB88640D75D2749E8C9DC120B8D"
     }
+  },
+  "download": {
+    "win-x64": "https://1drv.ms/u/c/4d266724b56adfc6/IQDIyvbZgP35TK4r-eKxFav_Ac-ceLFWdksvdhCyNtZtS48?e=OGnVYc",
+    "linux-arm64": "https://1drv.ms/u/c/4d266724b56adfc6/IQB8Dhwd5JnAT54wBwxwofl0AWCtBXCbUvmWF1w-z_4Nblo?e=Ervo5R",
+    "osx-arm64": "https://1drv.ms/u/c/4d266724b56adfc6/IQDe8z3D7uqESbWQOlQJykbrAVaPNKeUp0canU-b2CfLpc8?e=BGt6FH",
+    "osx-x64": "https://1drv.ms/u/c/4d266724b56adfc6/IQBt0bPtkQvZQY-vDG1yTd1LAXUVISKGXkRmAZLFZwc1KOA?e=DPpHYT"
   }
 }
