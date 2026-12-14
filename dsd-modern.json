@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "release_date": "2026-12-13",
+  "min_version": "1.0.0",
+  "important": false,
+  "title_de": "Die neue Deutsche Schule Datenbank",
+  "title_en": "The new Deutsche Schule Datenbank",
+  "notes": {
+    "de": [
+      "Erste Version der neuen Plattform für Windows, Apple Mac (Apple Silicon und Intel) und Raspberry Pi 5.",
+      "Für den Mac: die passende ZIP-Datei laden (Apple Silicon = M1, M2, M3 … / Intel), entpacken, „DSD einrichten.command“ mit der rechten Maustaste anklicken → Öffnen (nur beim ersten Mal). Danach DSD.app in den Programme-Ordner ziehen."
+    ],
+    "en": [
+      "First version of the new platform for Windows, Apple Mac (Apple Silicon and Intel) and Raspberry Pi 5.",
+      "On a Mac: download the matching zip (Apple Silicon = M1, M2, M3 … / Intel), unpack it, right-click \"DSD einrichten.command\" → Open (first time only). Then drag DSD.app into the Applications folder."
+    ]
+  },
+  "requirements": {
+    "de": [
+      "Windows 10 oder 11 (64-Bit) – kein .NET nötig, keine Administratorrechte nötig.",
+      "Apple Mac mit macOS 13 oder neuer (Apple Silicon oder Intel).",
+      "Raspberry Pi 5 mit 64-Bit Raspberry Pi OS (Desktop).",
+      "Die Schulschriften (MexMW, TFrakRegDFX, Handschrift) für die Arbeitsblätter."
+    ],
+    "en": [
+      "Windows 10 or 11 (64-bit) – no .NET and no administrator rights needed.",
+      "Apple Mac with macOS 13 or newer (Apple Silicon or Intel).",
+      "Raspberry Pi 5 with 64-bit Raspberry Pi OS (desktop).",
+      "The school fonts (MexMW, TFrakRegDFX, Handschrift) for the worksheets."
+    ]
+  },
+  "data_note": {
+    "de": [
+      "Ihre Daten (Schüler, Noten, Einstellungen) bleiben beim Update erhalten."
+    ],
+    "en": [
+      "Your data (students, grades, settings) is kept when you update."
+    ]
+  },
+  "platforms": [
+    "win-x64",
+    "osx-arm64",
+    "osx-x64",
+    "linux-arm64"
+  ],
+  "files": {
+    "win-x64": {
+      "file": "DSD-Modern-Setup-1.0.0-win-x64.exe",
+      "bytes": 46676101,
+      "sha256": "76C4DEAB928A526738F9C252B20F676839185B36D56E68CC405D0D40B0DD1AD2"
+    },
+    "linux-arm64": {
+      "file": "DSD-Modern-1.0.0-linux-arm64.run",
+      "bytes": 55559048,
+      "sha256": "6F1A6B1A730A19CFBDF7C67DA13967EF8A8D7A09EF180FBFF821CDA585F017CA"
+    },
+    "osx-arm64": {
+      "file": "DSD-Modern-1.0.0-osx-arm64.zip",
+      "bytes": 60337138,
+      "sha256": "62B4EE9F610E08B25487F1AEF711A5BED52EEFCF57D06F84F93639BAE31B02A2"
+    },
+    "osx-x64": {
+      "file": "DSD-Modern-1.0.0-osx-x64.zip",
+      "bytes": 62990233,
+      "sha256": "87ABED31E5B89180F9C8986B1CFB9169F2CAE38584CC7D1E70FF21E0F85F8EFA"
+    }
+  }
+}
