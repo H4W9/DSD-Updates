@@ -1,29 +1,31 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "release_date": "2026-12-14",
   "min_version": "1.0.0",
   "important": false,
-  "title_de": "Verbesserungen und Korrekturen",
-  "title_en": "Improvements and fixes",
+  "title_de": "Verbesserungen",
+  "title_en": "Improvements",
   "notes": {
     "de": [
-      "Updates werden jetzt im Programm heruntergeladen, mit Fortschrittsbalken wie bei den Modulen, ohne Browser. Danach schließt „Update installieren“ DSD, installiert die neue Version und startet DSD wieder.",
-      "Schmale Fenster: Seiten, die nicht ganz passen, lassen sich seitlich verschieben, statt sich zu überlappen (z. B. Lieder Schatz).",
-      "Luther Bibel: die Bildlaufleisten liegen neben den Listen, nicht mehr über der Markierung.",
-      "Geschichte-Bericht (Sprüche / Geschicht): der Text wird rechts nicht mehr abgeschnitten.",
-      "Ich lerne das ABC / 123: die Buchstaben zum Nachfahren liegen auf allen Blättern genau auf den Linien.",
-      "Ich lerne das ABC / 123: Name und Buchstaben zum Nachfahren nehmen beide die gewählte Farbe und Intensität.",
-      "Einstellungen: Standard-Intensität zum Nachfahren (vorgegeben 10 %). Eine Änderung gilt für alle Blätter zum Nachfahren.",
+      "Projektion: neue Einstellung „Meine Schriftgröße“ bestimmt, auf welche Größe der Knopf „Meine Schriftgröße“ springt.",
+      "Projektion: „Größte Schrift für die Projektion“ ist jetzt die Grenze für jede Projektion (Lieder, Gebete, Bibel, Sprüche, Geschichten).",
+      "Projektion: der Mauszeiger kann ein farbiger Punkt sein, wie ein Laserpointer (ein/aus und Farbe unter Einstellungen → Projektion).",
+      "Projektion: das Wort unter dem Mauszeiger kann sich einfärben, zum Mitzeigen beim Lesen (ein/aus und Farbe unter Einstellungen → Projektion).",
+      "Projektion: die Knopfleiste wird immer gezeigt, wenn nichts anderes gewählt ist.",
+      "Einstellungen → Projektion: das Fraktur-Beispiel zeigt Schluss-s und ch-Ligatur.",
+      "Melodie-Spieler: öffnet im Vollbild (F11 oder „Vollbild“ schaltet zurück), mit Knopf zum Schließen.",
+      "Melodie-Spieler: mit ◀ ▶ (oder Bild ↑ / Bild ↓) durch alle Melodien eines Liedes blättern, ohne den Spieler zu schließen.",
       "Für den Mac: die passende ZIP-Datei laden (Apple Silicon = M1, M2, M3 … / Intel), entpacken, „DSD einrichten.command“ mit der rechten Maustaste anklicken → Öffnen (nur beim ersten Mal). Danach DSD.app in den Programme-Ordner ziehen."
     ],
     "en": [
-      "Updates now download inside the program, with a progress bar like the modules and no browser. Then “Install update” closes DSD, installs the new version and starts DSD again.",
-      "Narrow windows: pages that don't fit scroll sideways instead of overlapping (e.g. Song Books).",
-      "Luther Bible: the scroll bars sit beside the lists, no longer over the highlight.",
-      "Story report (Sprüche / Geschicht): text is no longer cut off at the right edge.",
-      "I learn the ABC / 123: the trace letters sit exactly on the lines on every sheet.",
-      "I learn the ABC / 123: the trace name and letters both use the chosen colour and intensity.",
-      "Settings: default trace intensity (10 % to start). Changing it applies to every tracing sheet.",
+      "Projection: new setting “My font size” sets the size the “My font size” button jumps to.",
+      "Projection: “Max font size for projection” is now the limit for every projection (songs, prayers, Bible, Sprüche, stories).",
+      "Projection: the mouse pointer can be a coloured dot, like a laser pointer (on/off and colour in Settings → Projection).",
+      "Projection: the word under the mouse pointer can change colour, to point along while reading (on/off and colour in Settings → Projection).",
+      "Projection: the button bar is always shown unless you choose otherwise.",
+      "Settings → Projection: the Fraktur example shows the Schluss-s and the ch ligature.",
+      "Melody player: opens full screen (F11 or “Full screen” switches back), with a close button.",
+      "Melody player: step through all melodies of a song with ◀ ▶ (or Page Up / Page Down) without closing the player.",
       "On a Mac: download the matching zip (Apple Silicon = M1, M2, M3 … / Intel), unpack it, right-click \"DSD einrichten.command\" → Open (first time only). Then drag DSD.app into the Applications folder."
     ]
   },
@@ -58,23 +60,23 @@
   "files": {
     "win-x64": {
       "file": "DSD-Modern-Setup-win-x64.exe",
-      "bytes": 211843185,
-      "sha256": "CBF47C1E9D5CC82E97367B9462A091E66434E3C03ECC8AED7A4AE5520F4D404B"
+      "bytes": 211770830,
+      "sha256": "88F882CCCF5B31E629D30913732600A2150512101A8C227F09F0B7C6153056C8"
     },
     "linux-arm64": {
       "file": "DSD-Modern-linux-arm64.run",
-      "bytes": 239305492,
-      "sha256": "5A7ABA0986DB4333C4A8D61F2FBEAEFD860925782AD4B3AB5ACDA14ECC6F97D4"
+      "bytes": 239300354,
+      "sha256": "105BF7C5AF26A7B33B96F7FD01DE712B9FC8E0E17F9C2260AD38D0B2EFB80068"
     },
     "osx-arm64": {
       "file": "DSD-Modern-osx-arm64.zip",
-      "bytes": 248602743,
-      "sha256": "4D771E54F803BE7590202F229FCDEAF6C14097BA526EEC8DA79DD82EA7942CE6"
+      "bytes": 248607496,
+      "sha256": "B0AE522D713074C1096492F27F486E8BA2698AE5CA79A8F27E8607DFF231182C"
     },
     "osx-x64": {
       "file": "DSD-Modern-osx-x64.zip",
-      "bytes": 251255830,
-      "sha256": "45B7F29637563590DCA7AA33729824F85D4CAD23770AE534BDE22255F8BC51C7"
+      "bytes": 251260583,
+      "sha256": "34C97C7AF679A780C55B9598FB3163E10B2F006C812672906B6B2F457FC8E642"
     }
   },
   "download": {
