@@ -1,0 +1,12 @@
+{
+  "id": "pdf-bibel",
+  "version": "1",
+  "parts": [
+    {
+      "name": "Die Heilige Schrift.pdf",
+      "bytes": 321445863,
+      "unpacked": 321445863,
+      "sha256": "4B3123B45E2FCEBCB96C248440B0BCFE9453A57FEA2B04F184B6F6DF1926D1F7"
+    }
+  ]
+}
