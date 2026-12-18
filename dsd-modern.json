@@ -1,31 +1,51 @@
 {
-  "version": "1.0.3",
-  "release_date": "2026-12-14",
+  "version": "1.0.4",
+  "release_date": "2026-12-17",
   "min_version": "1.0.0",
   "important": false,
-  "title_de": "Verbesserungen",
-  "title_en": "Improvements",
+  "title_de": "Verbesserungen und Korrekturen",
+  "title_en": "Improvements and fixes",
   "notes": {
     "de": [
-      "Projektion: neue Einstellung „Meine Schriftgröße“ bestimmt, auf welche Größe der Knopf „Meine Schriftgröße“ springt.",
-      "Projektion: „Größte Schrift für die Projektion“ ist jetzt die Grenze für jede Projektion (Lieder, Gebete, Bibel, Sprüche, Geschichten).",
-      "Projektion: der Mauszeiger kann ein farbiger Punkt sein, wie ein Laserpointer (ein/aus und Farbe unter Einstellungen → Projektion).",
-      "Projektion: das Wort unter dem Mauszeiger kann sich einfärben, zum Mitzeigen beim Lesen (ein/aus und Farbe unter Einstellungen → Projektion).",
-      "Projektion: die Knopfleiste wird immer gezeigt, wenn nichts anderes gewählt ist.",
-      "Einstellungen → Projektion: das Fraktur-Beispiel zeigt Schluss-s und ch-Ligatur.",
-      "Melodie-Spieler: öffnet im Vollbild (F11 oder „Vollbild“ schaltet zurück), mit Knopf zum Schließen.",
-      "Melodie-Spieler: mit ◀ ▶ (oder Bild ↑ / Bild ↓) durch alle Melodien eines Liedes blättern, ohne den Spieler zu schließen.",
+      "Übersicht: neue Anordnung – Vers für heute zuerst, die Lieder daneben; Schuljahr-Zahlen und -Balken unten.",
+      "Übersicht: „Übersicht anpassen“ – jeden Block ein- oder ausblenden, verschieben und halbe oder ganze Breite wählen.",
+      "Übersicht: ein Klick auf den Vers für heute öffnet die Luther Bibel bei diesem Vers.",
+      "Übersicht: die Kachel Klassen zeigt jetzt die Zahl der Jungen und Mädchen.",
+      "Neu: „Die Heilige Schrift (PDF)“ unter Bibeln, ein Zusatzmodul (Einstellungen → Zusatzmodule). Links die Lesezeichen, die Seiten werden wie in einem Buch umgeblättert: eine Ecke ziehen, klicken, Pfeiltasten oder Mausrad. Ein Lesezeichen blättert schnell zu seiner Seite. Ist das alte DSD installiert, wird sie dort gefunden, ohne Herunterladen.",
+      "Luther Bibel: neuer Knopf „Verlauf“ – gelesene Kapitel, ein Eintrag pro Tag, öffnen wieder beim Vers; ✕ löscht einen Eintrag.",
+      "Lieder Verlauf: jedes Lied steht einmal pro Tag darin; ✕ löscht einen einzelnen Eintrag.",
+      "Sprüche / Geschicht: der Text wird wie ein Lied im Lieder Schatz gezeigt und kann markiert und kopiert werden; die Berichte sind einen Klick entfernt.",
+      "Projektion: neue Einstellungen für Zeilenabstand, Hervorheben pro Wort oder pro Zeile und Textbreite für Luther, Sprüche und Geschichten (Standard 80 %, 100 % = ganze Breite).",
+      "Einstellungen werden beim Ändern gespeichert – keine Speichern-Knöpfe mehr.",
+      "Updates bringen jetzt auch neue Inhalte (Lieder, Sprüche, Geschichten und mehr).",
+      "Erster Start: die Suche nach dem alten DSD schaut zuerst in seinem Installationsordner, dann in Dokumente und Desktop, und zeigt den Pfad der gefundenen Datei.",
+      "Lieder Schatz: das Kästchen „Wortliste zeigen“ beim Kreuzworträtsel ist wieder da.",
+      "101–108: der Bibelvers eines Buches erscheint bei jeder gewählten Lektion, nicht nur bei der ersten.",
+      "ABC / DUD Schreiben: Buchstabenkarte und Spurzeilen jedes Buchstabens nach dem ersten werden jetzt richtig gedruckt.",
+      "Bilder-Kreuzworträtsel: die grauen Felder werden jetzt wie im Original gedruckt.",
+      "Bibelvers Schreiben und 201–205 Denken und Schreiben: Linien und Abstände entsprechen jetzt den Originalen.",
+      "Sprüche / Geschicht Bibelvers-Buch: der Text auf dem Umschlag ist korrigiert.",
       "Für den Mac: die passende ZIP-Datei laden (Apple Silicon = M1, M2, M3 … / Intel), entpacken, „DSD einrichten.command“ mit der rechten Maustaste anklicken → Öffnen (nur beim ersten Mal). Danach DSD.app in den Programme-Ordner ziehen."
     ],
     "en": [
-      "Projection: new setting “My font size” sets the size the “My font size” button jumps to.",
-      "Projection: “Max font size for projection” is now the limit for every projection (songs, prayers, Bible, Sprüche, stories).",
-      "Projection: the mouse pointer can be a coloured dot, like a laser pointer (on/off and colour in Settings → Projection).",
-      "Projection: the word under the mouse pointer can change colour, to point along while reading (on/off and colour in Settings → Projection).",
-      "Projection: the button bar is always shown unless you choose otherwise.",
-      "Settings → Projection: the Fraktur example shows the Schluss-s and the ch ligature.",
-      "Melody player: opens full screen (F11 or “Full screen” switches back), with a close button.",
-      "Melody player: step through all melodies of a song with ◀ ▶ (or Page Up / Page Down) without closing the player.",
+      "Overview: new layout – verse of the day first with the songs beside it; the school year figures and bar at the bottom.",
+      "Overview: “Customize the overview” – show, hide and move each block, and choose half or full width.",
+      "Overview: clicking the verse of the day opens the Luther Bible at that verse.",
+      "Overview: the Classes tile now shows the number of boys and girls.",
+      "New: “Die Heilige Schrift (PDF)” under Bibles, an add-on module (Settings → Add-on modules). Its bookmarks are on the left and the pages turn like a book: drag a corner, click, or use the arrow keys or the mouse wheel. Picking a bookmark flips quickly to that page. If the old DSD is installed, it is found there without downloading.",
+      "Luther Bible: new “History” button – chapters you read, one entry a day, open again at the verse; ✕ deletes an entry.",
+      "Song history: each song appears once a day; ✕ deletes a single entry.",
+      "Sprüche / Geschicht: the text shows like a song in Song Books and can be selected and copied; the reports are a click away.",
+      "Projection: new settings for line spacing, highlighting per word or per row, and text width for Luther, Sprüche and stories (default 80 %, 100 % = full width).",
+      "Settings save as you change them – no more Save buttons.",
+      "Updates now also bring new content (songs, Sprüche, stories and more).",
+      "First start: the search for the old DSD looks in its install folder first, then Documents and Desktop, and shows the path of the file it found.",
+      "Song Books: the crossword's “Show word list” checkbox is back.",
+      "101–108: a book's Bible verse shows whichever lessons are selected, not only the first.",
+      "ABC / DUD writing: the letter card and trace rows of every letter after the first now print correctly.",
+      "Picture crossword: the grey cells now print like the original.",
+      "Bible verse writing and 201–205 Thinking and Writing sheets: lines and spacing now match the originals.",
+      "Sprüche / Geschicht Bible verse book: the cover text is corrected.",
       "On a Mac: download the matching zip (Apple Silicon = M1, M2, M3 … / Intel), unpack it, right-click \"DSD einrichten.command\" → Open (first time only). Then drag DSD.app into the Applications folder."
     ]
   },
@@ -60,23 +80,23 @@
   "files": {
     "win-x64": {
       "file": "DSD-Modern-Setup-win-x64.exe",
-      "bytes": 211773745,
-      "sha256": "FB2E813F05CA07837B64FFFCB08A3E3FA7EC31AC5B1F981586926F5C914F4102"
+      "bytes": 214854796,
+      "sha256": "F4CA6EB1DAE2C5B42AD27F1AEBDEDF7D3A8C8F4BB1451A2923C57D841D6F9183"
     },
     "linux-arm64": {
       "file": "DSD-Modern-linux-arm64.run",
-      "bytes": 239300886,
-      "sha256": "0DBDF5DE8A90FB94AC17F24C44D743481EBF56FFB1B8EEC5483FDE63364693E7"
+      "bytes": 243092419,
+      "sha256": "04B6F865F1EE3999D8FF12B2E8D6FAD21E0CB4CFF62B4F1D44D98C412C07B0E9"
     },
     "osx-arm64": {
       "file": "DSD-Modern-osx-arm64.zip",
-      "bytes": 248607449,
-      "sha256": "CE67C081456C9E76DBAA1D3057DEF199EF8BEB805DB11E4216EAE16459DA005F"
+      "bytes": 252409933,
+      "sha256": "ACA798779346B986B5FF8F6F18E5C941DE3F9CF30AF09ACAAE271C0572758F92"
     },
     "osx-x64": {
       "file": "DSD-Modern-osx-x64.zip",
-      "bytes": 251260533,
-      "sha256": "E455CF885B29A649841ABD4E5A2EB0FAB2BB13DE88F35D51C5B9A098F450CA1A"
+      "bytes": 255275486,
+      "sha256": "A91AFC7FA7E2F6BE51501053A425649834EB4CC4298182DCA3588FA281825CC1"
     }
   },
   "download": {
